@@ -1,0 +1,24 @@
+.layout { display: grid; grid-template-columns: 260px 1fr; gap: 1.5rem; align-items: start; }
+.sidebar { position: sticky; top: 80px; }
+.filterBox { background: var(--surface); border-radius: var(--radius); border: 1px solid var(--border); padding: 1.25rem; }
+.filterHeader { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.25rem; }
+.filterHeader h3 { font-size: 16px; }
+.clearBtn { background: none; border: none; color: var(--accent); font-size: 12px; font-weight: 600; cursor: pointer; }
+.filterGroup { margin-bottom: 1.25rem; }
+.filterGroup label { display: block; font-size: 12px; font-weight: 700; color: var(--text2); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 8px; }
+.filterInput, .filterSelect {
+  width: 100%; padding: 9px 12px; border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm); font-size: 13px; font-family: inherit;
+  background: var(--surface); color: var(--text); outline: none; transition: border 0.15s;
+}
+.filterInput:focus, .filterSelect:focus { border-color: var(--primary-light); }
+.radioLabel { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--text2); padding: 4px 0; cursor: pointer; font-weight: 400; }
+.radioLabel input { accent-color: var(--primary); }
+.main { min-width: 0; }
+.resultsHeader { margin-bottom: 1rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.25rem; }
+
+@media (max-width: 900px) {
+  .layout { grid-template-columns: 1fr; }
+  .sidebar { position: static; }
+}

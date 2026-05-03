@@ -1,0 +1,41 @@
+.banner {
+  height: 280px;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+}
+.bannerImg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.bannerOverlay { position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.75), rgba(0,0,0,0.2)); }
+.bannerContent { position: relative; z-index: 1; padding: 1.5rem; max-width: 1200px; width: 100%; margin: 0 auto; }
+.backBtn { color: rgba(255,255,255,0.8); font-size: 13px; font-weight: 500; display: inline-block; margin-bottom: 10px; }
+.backBtn:hover { color: #fff; }
+.typeBadge { padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: 700; }
+.eventTitle { color: #fff; font-size: clamp(22px, 4vw, 36px); letter-spacing: -0.5px; margin: 8px 0 6px; }
+.collegeName { color: rgba(255,255,255,0.85); font-size: 15px; font-weight: 600; }
+
+.layout { display: grid; grid-template-columns: 1fr 300px; gap: 1.5rem; align-items: start; }
+.main { min-width: 0; }
+.sidebar { position: sticky; top: 80px; }
+
+.infoGrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem; margin-bottom: 1.5rem; }
+.infoCard { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 1rem; display: flex; gap: 12px; align-items: flex-start; }
+.infoIcon { font-size: 20px; flex-shrink: 0; }
+.infoLabel { font-size: 11px; font-weight: 700; color: var(--text3); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 3px; }
+.infoValue { font-weight: 700; font-size: 14px; color: var(--text); }
+
+.section { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.25rem; margin-bottom: 1rem; }
+.sectionTitle { font-size: 17px; margin-bottom: 12px; }
+
+.registerBox { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.25rem; margin-bottom: 1rem; }
+.feeDisplay { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; padding-bottom: 1rem; border-bottom: 1px solid var(--border); }
+.feeBig { font-size: 28px; font-weight: 800; }
+
+.orgCard { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.25rem; }
+
+.prizeCard { background: var(--surface3); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 1rem; text-align: center; min-width: 120px; }
+
+@media (max-width: 900px) {
+  .layout { grid-template-columns: 1fr; }
+  .sidebar { position: static; }
+}
